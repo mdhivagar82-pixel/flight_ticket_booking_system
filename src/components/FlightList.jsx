@@ -59,7 +59,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
     <div style={{ width: '100%', maxWidth: '1000px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '24px' }}>
       
       {/* Search Metadata & Back Button */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <div className="flight-list-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button onClick={onBack} className="btn btn-secondary" style={{ padding: '8px 16px', fontSize: '0.85rem' }}>
           ← Edit Search
         </button>
@@ -74,7 +74,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
       </div>
 
       {/* Sorting & Filtering Toolbar */}
-      <div className="glass-panel" style={{ padding: '16px 24px', display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div className="glass-panel flight-toolbar" style={{ padding: '16px 24px', display: 'flex', flexWrap: 'wrap', gap: '20px', alignItems: 'center', justifyContent: 'space-between' }}>
         <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
           <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: '6px' }}>
             <SlidersHorizontal size={14} /> Filter Airline:
@@ -142,7 +142,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                 className="flight-summary-row"
               >
                 {/* Airline & Rating */}
-                <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+                <div className="flight-airline-info" style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                   <div style={{
                     width: '44px',
                     height: '44px',
@@ -168,7 +168,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                 </div>
 
                 {/* Timeline Route (From -> Duration -> To) */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+                <div className="flight-route-info" style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                   {/* Origin */}
                   <div style={{ textAlign: 'right', minWidth: '60px' }}>
                     <div style={{ fontSize: '1.15rem', fontWeight: 700 }}>{flight.departureTime}</div>
@@ -211,7 +211,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                 </div>
 
                 {/* Price Label */}
-                <div style={{ textAlign: 'center' }}>
+                <div className="flight-price-info" style={{ textAlign: 'center' }}>
                   <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>From</div>
                   <div style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-primary)' }}>
                     ${flight.basePrice}
@@ -219,7 +219,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                 </div>
 
                 {/* Trigger Button */}
-                <div style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center', gap: '10px' }}>
+                <div className="flight-action-info" style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center', gap: '10px' }}>
                   <button className="btn btn-secondary" style={{ padding: '8px 16px', fontSize: '0.85rem' }}>
                     {isExpanded ? 'Hide Classes' : 'Select Flight'}
                     {isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
@@ -245,7 +245,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                   </div>
 
                   {/* 4 Cabin Class Grid */}
-                  <div style={{
+                  <div className="cabin-upgrade-grid" style={{
                     display: 'grid',
                     gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))',
                     gap: '16px',
@@ -323,7 +323,7 @@ export default function FlightList({ flights, passengers, onSelectFlight, onBack
                   </div>
 
                   {/* Action Booking Drawer */}
-                  <div style={{
+                  <div className="booking-drawer" style={{
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center',

@@ -87,7 +87,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
   const totalCost = ticketCost + taxes;
 
   return (
-    <div style={{
+    <div className="booking-layout-grid" style={{
       width: '100%',
       maxWidth: '1000px',
       margin: '0 auto',
@@ -97,7 +97,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
       alignItems: 'start'
     }}>
       {/* Left side: Booking details form */}
-      <div className="glass-panel animate-fade-in-up glow-effect">
+      <div className="glass-panel animate-fade-in-up glow-effect booking-form-panel">
         <div className="card-header">
           <h2 style={{ fontSize: '1.25rem', fontWeight: 700 }}>Passenger Details</h2>
           <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
@@ -138,7 +138,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
                   Passenger {index + 1} {isPrimary && <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: 500 }}>(Primary Passenger)</span>}
                 </h4>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                <div className="passenger-name-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
                   {/* First Name */}
                   <div className="form-group">
                     <label className="form-label" htmlFor={`p-${index}-fname`}>First Name</label>
@@ -180,7 +180,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
                   </div>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: '16px' }}>
+                <div className="passenger-details-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: '16px' }}>
                   {/* Gender */}
                   <div className="form-group">
                     <label className="form-label" htmlFor={`p-${index}-gender`}>Gender</label>
@@ -229,7 +229,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
               Your electronic boarding passes and flight updates will be sent here.
             </p>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+            <div className="contact-info-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
               {/* Email Address */}
               <div className="form-group">
                 <label className="form-label" htmlFor="contact-email">Email Address</label>
@@ -273,7 +273,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
           </div>
 
           {/* Buttons */}
-          <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '16px' }}>
+          <div className="form-actions" style={{ display: 'flex', justifyContent: 'space-between', marginTop: '16px' }}>
             <button type="button" onClick={onBack} className="btn btn-secondary">
               Back to Flights
             </button>
@@ -289,7 +289,7 @@ export default function BookingForm({ flight, cabinClass, passengersCount, onSub
       </div>
 
       {/* Right side: Selected Flight Summary Sidebar */}
-      <div className="glass-panel animate-slide-in-right delay-100" style={{ position: 'sticky', top: '24px' }}>
+      <div className="glass-panel animate-slide-in-right delay-100 booking-sidebar" style={{ position: 'sticky', top: '24px' }}>
         <div className="card-header" style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.08)' }}>
           <h3 style={{ fontSize: '1rem', fontWeight: 700 }}>Booking Summary</h3>
         </div>

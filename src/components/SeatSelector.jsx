@@ -103,7 +103,7 @@ export default function SeatSelector({ flight, cabinClass, passengerNames, onSub
   }
 
   return (
-    <div style={{
+    <div className="seat-selector-layout-grid" style={{
       width: '100%',
       maxWidth: '1000px',
       margin: '0 auto',
@@ -309,7 +309,7 @@ export default function SeatSelector({ flight, cabinClass, passengerNames, onSub
       </div>
 
       {/* Right Column: Active Booking Confirmation Box */}
-      <div className="glass-panel animate-slide-in-right delay-100" style={{ position: 'sticky', top: '24px' }}>
+      <div className="glass-panel animate-slide-in-right delay-100 seat-selector-sidebar" style={{ position: 'sticky', top: '24px' }}>
         <div className="card-header">
           <h3 style={{ fontSize: '1rem', fontWeight: 700 }}>Seat Selections</h3>
         </div>
@@ -357,7 +357,7 @@ export default function SeatSelector({ flight, cabinClass, passengerNames, onSub
             </div>
           )}
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '10px' }}>
+          <div className="seat-selector-actions" style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '10px' }}>
             <button
               onClick={handleConfirm}
               disabled={!allSeatsSelected}

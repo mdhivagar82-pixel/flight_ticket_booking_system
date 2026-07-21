@@ -127,7 +127,7 @@ export default function App() {
           </span>
         </div>
 
-        <nav style={{ display: 'flex', gap: '24px', fontSize: '0.85rem', fontWeight: 500, color: 'var(--text-secondary)', alignItems: 'center' }}>
+        <nav className="app-nav" style={{ display: 'flex', gap: '24px', fontSize: '0.85rem', fontWeight: 500, color: 'var(--text-secondary)', alignItems: 'center' }}>
           <span style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }} className="nav-item-hover">
             <Compass size={14} /> Explore
           </span>
@@ -180,37 +180,37 @@ export default function App() {
         <div className="step-indicator">
           <div className={`step-node ${activeIdx >= 1 ? (activeIdx > 1 ? 'completed' : 'active') : ''}`}>
             <div className="step-circle">{activeIdx > 1 ? '✓' : '1'}</div>
-            <span>Search</span>
+            <span className="step-node-text">Search</span>
           </div>
           <div className={`step-line ${activeIdx > 1 ? 'filled' : ''}`}></div>
           
           <div className={`step-node ${activeIdx >= 2 ? (activeIdx > 2 ? 'completed' : 'active') : ''}`}>
             <div className="step-circle">{activeIdx > 2 ? '✓' : '2'}</div>
-            <span>Flights</span>
+            <span className="step-node-text">Flights</span>
           </div>
           <div className={`step-line ${activeIdx > 2 ? 'filled' : ''}`}></div>
 
           <div className={`step-node ${activeIdx >= 3 ? (activeIdx > 3 ? 'completed' : 'active') : ''}`}>
             <div className="step-circle">{activeIdx > 3 ? '✓' : '3'}</div>
-            <span>Passenger</span>
+            <span className="step-node-text">Passenger</span>
           </div>
           <div className={`step-line ${activeIdx > 3 ? 'filled' : ''}`}></div>
 
           <div className={`step-node ${activeIdx >= 4 ? (activeIdx > 4 ? 'completed' : 'active') : ''}`}>
             <div className="step-circle">{activeIdx > 4 ? '✓' : '4'}</div>
-            <span>Seats</span>
+            <span className="step-node-text">Seats</span>
           </div>
           <div className={`step-line ${activeIdx > 4 ? 'filled' : ''}`}></div>
 
           <div className={`step-node ${activeIdx >= 5 ? 'completed' : ''}`}>
             <div className="step-circle">5</div>
-            <span>Boarding Pass</span>
+            <span className="step-node-text">Boarding Pass</span>
           </div>
         </div>
       )}
 
       {/* Dynamic Screen Render */}
-      <main style={{ flex: 1, display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%' }}>
+      <main className="app-main-content" style={{ flex: 1, display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%' }}>
         {step === "auth" && (
           <AuthScreen onLocalSignIn={(userData) => {
             setUser(userData);

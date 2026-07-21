@@ -96,7 +96,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
     <div style={{ width: '100%', maxWidth: '800px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '32px' }}>
       
       {/* Confirmation Banner */}
-      <div className="glass-panel animate-fade-in-up" style={{ padding: '24px', textAlign: 'center', borderColor: 'var(--success)', background: 'rgba(16, 185, 129, 0.05)' }}>
+      <div className="glass-panel animate-fade-in-up confirm-banner" style={{ padding: '24px', textAlign: 'center', borderColor: 'var(--success)', background: 'rgba(16, 185, 129, 0.05)' }}>
         <div style={{
           width: '56px',
           height: '56px',
@@ -155,7 +155,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
           return (
             <div
               key={index}
-              className="glass-panel animate-fade-in-up printable-pass"
+              className="glass-panel animate-fade-in-up printable-pass boarding-pass-card"
               style={{
                 display: 'flex',
                 borderRadius: '20px',
@@ -166,7 +166,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
               }}
             >
               {/* Decorative Circle Ticket Notches */}
-              <div style={{
+              <div className="ticket-notch notch-left" style={{
                 position: 'absolute',
                 top: '50%',
                 left: '-10px',
@@ -178,7 +178,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
                 zIndex: 4,
                 boxShadow: 'inset -3px 0 5px rgba(0,0,0,0.5)'
               }} />
-              <div style={{
+              <div className="ticket-notch notch-right" style={{
                 position: 'absolute',
                 top: '50%',
                 right: '-10px',
@@ -192,7 +192,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
               }} />
 
               {/* Main Pass Area */}
-              <div style={{ flex: 1, padding: '28px', borderRight: '1px dashed rgba(255,255,255,0.12)', position: 'relative' }}>
+              <div className="pass-main-area" style={{ flex: 1, padding: '28px', borderRight: '1px dashed rgba(255,255,255,0.12)', position: 'relative' }}>
                 {/* Header info */}
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -230,7 +230,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
                 </div>
 
                 {/* Grid Metadata */}
-                <div style={{
+                <div className="pass-metadata-grid" style={{
                   display: 'grid',
                   gridTemplateColumns: 'repeat(4, 1fr)',
                   gap: '16px',
@@ -270,7 +270,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
               </div>
 
               {/* Side Boarding Coupon Area */}
-              <div style={{
+              <div className="pass-coupon-area" style={{
                 width: '210px',
                 padding: '28px',
                 display: 'flex',
@@ -350,7 +350,7 @@ export default function BoardingPass({ flight, cabinClass, passengerData, select
       </div>
 
       {/* Booking Actions Toolbar */}
-      <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', marginTop: '16px' }}>
+      <div className="pass-actions-toolbar" style={{ display: 'flex', justifyContent: 'center', gap: '16px', marginTop: '16px' }}>
         <button onClick={handlePrint} className="btn btn-secondary" style={{ padding: '12px 24px' }}>
           <Printer size={18} />
           Print Tickets

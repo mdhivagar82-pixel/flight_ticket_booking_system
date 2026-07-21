@@ -102,7 +102,7 @@ export default function MyBookings({ user, onBack }) {
 
   return (
     <div className="glass-panel animate-fade-in-up glow-effect" style={{ width: '100%', maxWidth: '850px', margin: '0 auto', padding: '32px' }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px', borderBottom: '1px solid var(--glass-border)', paddingBottom: '16px' }}>
+      <div className="my-bookings-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px', borderBottom: '1px solid var(--glass-border)', paddingBottom: '16px' }}>
         <div>
           <span className="badge badge-primary" style={{ marginBottom: '6px' }}>Member Portal</span>
           <h2 style={{ fontSize: '1.4rem', fontWeight: 700 }}>Your Flight Bookings</h2>
@@ -157,7 +157,7 @@ export default function MyBookings({ user, onBack }) {
               }}
             >
               {/* Route */}
-              <div>
+              <div className="booking-item-route">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '1.1rem', fontWeight: 700 }}>
                   <span>{booking.flight.from}</span>
                   <ArrowRight size={14} style={{ color: 'var(--primary-light)' }} />
@@ -169,7 +169,7 @@ export default function MyBookings({ user, onBack }) {
               </div>
 
               {/* Date & Time */}
-              <div>
+              <div className="booking-item-datetime">
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.85rem' }}>
                   <Calendar size={12} style={{ color: 'var(--text-muted)' }} />
                   <span>{formatDate(booking.flight.date)}</span>
@@ -180,7 +180,7 @@ export default function MyBookings({ user, onBack }) {
               </div>
 
               {/* Class & Pax */}
-              <div>
+              <div className="booking-item-class">
                 <span className="badge" style={{
                   padding: '4px 8px',
                   fontSize: '0.7rem',
@@ -196,7 +196,7 @@ export default function MyBookings({ user, onBack }) {
               </div>
 
               {/* Action arrow */}
-              <div style={{ textAlign: 'right' }}>
+              <div className="booking-item-action" style={{ textAlign: 'right' }}>
                 <button className="btn btn-secondary" style={{ padding: '8px', borderRadius: '50%' }} title="Reprint Ticket">
                   <Printer size={14} />
                 </button>

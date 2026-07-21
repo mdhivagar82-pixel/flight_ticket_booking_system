@@ -89,7 +89,7 @@ export default function FlightSearch({ onSearch }) {
   };
 
   return (
-    <div className="glass-panel animate-fade-in-up glow-effect" style={{ width: '100%', maxWidth: '900px', margin: '0 auto' }}>
+    <div className="glass-panel animate-fade-in-up glow-effect search-panel" style={{ width: '100%', maxWidth: '900px', margin: '0 auto' }}>
       <div className="card-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <div>
           <h2 style={{ fontSize: '1.25rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -112,7 +112,7 @@ export default function FlightSearch({ onSearch }) {
           )}
 
           {/* Departure & Destination Row */}
-          <div style={{
+          <div className="route-inputs-grid" style={{
             display: 'grid',
             gridTemplateColumns: '1fr auto 1fr',
             gap: '12px',
@@ -180,7 +180,7 @@ export default function FlightSearch({ onSearch }) {
             <button
               type="button"
               onClick={handleSwap}
-              className="btn btn-secondary"
+              className="btn btn-secondary swap-button"
               style={{
                 width: '40px',
                 height: '40px',
@@ -256,7 +256,7 @@ export default function FlightSearch({ onSearch }) {
           </div>
 
           {/* Date, Passengers, & Class Row */}
-          <div style={{
+          <div className="search-params-grid" style={{
             display: 'grid',
             gridTemplateColumns: '2fr 1fr 1.5fr',
             gap: '16px'
@@ -333,7 +333,7 @@ export default function FlightSearch({ onSearch }) {
           </div>
 
           {/* SUBMIT BUTTON */}
-          <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '8px' }}>
+          <div className="search-submit-container" style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '8px' }}>
             <button type="submit" className="btn btn-primary" style={{ width: '100%', maxWidth: '240px', padding: '14px 28px', fontSize: '1rem' }}>
               <Search size={18} />
               Search Flights

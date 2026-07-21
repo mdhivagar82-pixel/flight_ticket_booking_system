@@ -516,3 +516,308 @@ select.form-input, input[type="date"].form-input {
   color: var(--accent-gold);
   border: 1px solid rgba(245, 158, 11, 0.25);
 }
+
+/* Mobile Responsive Styling */
+@media (max-width: 768px) {
+  /* Global Container Adjustments */
+  .app-container {
+    padding: 20px 12px !important;
+  }
+
+  .card-header,
+  .card-body {
+    padding: 16px !important;
+  }
+
+  /* App Header & Navigation styling */
+  .app-header {
+    flex-direction: column !important;
+    gap: 16px !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding-bottom: 16px !important;
+    margin-bottom: 24px !important;
+  }
+
+  .app-nav {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 12px 16px !important;
+    width: 100% !important;
+  }
+
+  .app-nav > div {
+    border-left: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: 100% !important;
+    gap: 12px !important;
+  }
+
+  /* Step Indicator Progress Tracker */
+  .step-indicator {
+    gap: 8px !important;
+    margin-bottom: 24px !important;
+  }
+
+  .step-node-text {
+    display: none !important;
+  }
+
+  .step-line {
+    width: 20px !important;
+  }
+
+  /* Flight Search Screen styling */
+  .search-panel {
+    max-width: 100% !important;
+  }
+
+  .route-inputs-grid {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+
+  .swap-button {
+    margin: 8px auto !important;
+    transform: rotate(90deg) !important;
+    margin-top: 0 !important;
+  }
+
+  .search-params-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .search-submit-container {
+    justify-content: stretch !important;
+  }
+
+  .search-submit-container button {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  /* Flight List Screen styling */
+  .flight-list-header {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+    text-align: center !important;
+  }
+
+  .flight-list-header button {
+    align-self: flex-start !important;
+  }
+
+  .flight-toolbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+    padding: 16px !important;
+  }
+
+  .flight-toolbar > div {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+  }
+
+  .flight-toolbar select {
+    width: 100% !important;
+  }
+
+  .flight-summary-row {
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-rows: auto auto auto !important;
+    grid-template-areas:
+      "airline price"
+      "route route"
+      "action action" !important;
+    gap: 16px !important;
+    padding: 16px !important;
+  }
+
+  .flight-airline-info {
+    grid-area: airline;
+  }
+
+  .flight-route-info {
+    grid-area: route;
+    width: 100% !important;
+    margin: 4px 0 !important;
+  }
+
+  .flight-price-info {
+    grid-area: price;
+    text-align: right !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+  }
+
+  .flight-action-info {
+    grid-area: action;
+    justify-content: stretch !important;
+  }
+
+  .flight-action-info button {
+    width: 100% !important;
+  }
+
+  .cabin-upgrade-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .booking-drawer {
+    flex-direction: column !important;
+    gap: 16px !important;
+    align-items: stretch !important;
+    text-align: center !important;
+  }
+
+  .booking-drawer button {
+    width: 100% !important;
+  }
+
+  /* Booking Form Screen styling */
+  .booking-layout-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .booking-sidebar {
+    position: static !important;
+  }
+
+  .passenger-name-grid,
+  .passenger-details-grid,
+  .contact-info-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse !important;
+    gap: 12px !important;
+  }
+
+  .form-actions button {
+    width: 100% !important;
+  }
+
+  /* Seat Selector Screen styling */
+  .seat-selector-layout-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .seat-selector-sidebar {
+    position: static !important;
+  }
+
+  .seat-button {
+    height: 32px !important;
+    margin: 2px !important;
+  }
+
+  .seat-selector-actions {
+    width: 100% !important;
+  }
+
+  /* Boarding Pass Screen styling */
+  .confirm-banner {
+    padding: 16px !important;
+  }
+
+  .boarding-pass-card {
+    flex-direction: column !important;
+  }
+
+  .pass-main-area {
+    border-right: none !important;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.12) !important;
+    padding: 20px 16px !important;
+  }
+
+  .ticket-notch {
+    top: auto !important;
+    bottom: 165px !important; /* aligns with horizontal split height */
+    transform: translateY(50%) !important;
+  }
+
+  .ticket-notch.notch-left {
+    left: -10px !important;
+  }
+
+  .ticket-notch.notch-right {
+    right: -10px !important;
+  }
+
+  .pass-metadata-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  .pass-coupon-area {
+    width: 100% !important;
+    padding: 20px 16px !important;
+    height: auto !important;
+  }
+
+  .pass-actions-toolbar {
+    flex-direction: column !important;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+
+  .pass-actions-toolbar button {
+    width: 100% !important;
+  }
+
+  /* My Bookings Screen styling */
+  .my-bookings-header {
+    flex-direction: column !important;
+    gap: 16px !important;
+    align-items: stretch !important;
+    text-align: center !important;
+  }
+
+  .my-bookings-header button {
+    align-self: flex-start !important;
+  }
+
+  .booking-item-card {
+    grid-template-columns: 1fr auto !important;
+    grid-template-areas:
+      "route action"
+      "datetime classinfo" !important;
+    gap: 12px !important;
+    padding: 16px !important;
+  }
+
+  .booking-item-route {
+    grid-area: route;
+  }
+
+  .booking-item-datetime {
+    grid-area: datetime;
+  }
+
+  .booking-item-class {
+    grid-area: classinfo;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    text-align: right !important;
+  }
+
+  .booking-item-action {
+    grid-area: action;
+    align-self: center !important;
+  }
+}
+
